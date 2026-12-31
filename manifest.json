@@ -1,0 +1,12 @@
+{
+    "display_name": "LangPack",
+    "loading_order": 1,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "FigCake",
+    "version": "1.5.0",
+    "homePage": "https://github.com/FigCake/ST.LangPack",
+    "auto_update": false
+}

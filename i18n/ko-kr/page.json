@@ -1,0 +1,7 @@
+{
+    "names": {
+        "[Unnamed Persona]": "[이름 없음]",
+        "<None>": "선택 안 함"
+    },
+    "perPage": "$1개씩"
+}
